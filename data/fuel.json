@@ -1,98 +1,98 @@
 {
-  "updated_at": "2026-12-22 15:49 UTC",
-  "dataset_date": "22-12-2026",
+  "updated_at": "2026-12-23 15:44 UTC",
+  "dataset_date": "23-12-2026",
   "source": "Ministero delle Imprese e del Made in Italy (MIMIT)",
   "source_url": "https://www.mimit.gov.it/images/stories/carburanti/MediaRegionaleStradale.csv",
   "license": "IODL 2.0",
   "note": "Prezzi medi regionali stradali MIMIT. Benzina e gasolio in modalita SELF.",
   "regions": {
     "ABRUZZO": {
-      "gasolio": 2.136,
-      "benzina": 1.875
+      "gasolio": 2.134,
+      "benzina": 1.874
     },
     "BASILICATA": {
-      "gasolio": 2.132,
-      "benzina": 1.893
+      "gasolio": 2.131,
+      "benzina": 1.892
     },
     "BOLZANO": {
-      "gasolio": 2.143,
-      "benzina": 1.883
+      "gasolio": 2.142,
+      "benzina": 1.882
     },
     "CALABRIA": {
-      "gasolio": 2.142,
-      "benzina": 1.879
+      "gasolio": 2.14,
+      "benzina": 1.878
     },
     "CAMPANIA": {
-      "gasolio": 2.108,
-      "benzina": 1.862
+      "gasolio": 2.106,
+      "benzina": 1.861
     },
     "EMILIA ROMAGNA": {
-      "gasolio": 2.127,
-      "benzina": 1.862
+      "gasolio": 2.126,
+      "benzina": 1.861
     },
     "FRIULI VENEZIA GIULIA": {
-      "gasolio": 2.136,
-      "benzina": 1.873
+      "gasolio": 2.134,
+      "benzina": 1.872
     },
     "LAZIO": {
-      "gasolio": 2.129,
-      "benzina": 1.87
-    },
-    "LIGURIA": {
-      "gasolio": 2.131,
-      "benzina": 1.866
-    },
-    "LOMBARDIA": {
-      "gasolio": 2.116,
-      "benzina": 1.854
-    },
-    "MARCHE": {
-      "gasolio": 2.13,
+      "gasolio": 2.126,
       "benzina": 1.869
     },
+    "LIGURIA": {
+      "gasolio": 2.13,
+      "benzina": 1.865
+    },
+    "LOMBARDIA": {
+      "gasolio": 2.115,
+      "benzina": 1.853
+    },
+    "MARCHE": {
+      "gasolio": 2.127,
+      "benzina": 1.867
+    },
     "MOLISE": {
-      "gasolio": 2.146,
-      "benzina": 1.888
+      "gasolio": 2.144,
+      "benzina": 1.887
     },
     "PIEMONTE": {
-      "gasolio": 2.127,
-      "benzina": 1.86
+      "gasolio": 2.125,
+      "benzina": 1.859
     },
     "PUGLIA": {
-      "gasolio": 2.121,
-      "benzina": 1.873
+      "gasolio": 2.119,
+      "benzina": 1.872
     },
     "SARDEGNA": {
-      "gasolio": 2.138,
-      "benzina": 1.877
+      "gasolio": 2.137,
+      "benzina": 1.876
     },
     "SICILIA": {
-      "gasolio": 2.131,
-      "benzina": 1.873
+      "gasolio": 2.13,
+      "benzina": 1.872
     },
     "TOSCANA": {
-      "gasolio": 2.131,
+      "gasolio": 2.13,
       "benzina": 1.872
     },
     "TRENTO": {
-      "gasolio": 2.134,
+      "gasolio": 2.132,
       "benzina": 1.868
     },
     "UMBRIA": {
-      "gasolio": 2.138,
-      "benzina": 1.88
+      "gasolio": 2.136,
+      "benzina": 1.878
     },
     "VALLE D'AOSTA": {
       "gasolio": 2.146,
       "benzina": 1.875
     },
     "VENETO": {
-      "gasolio": 2.12,
+      "gasolio": 2.118,
       "benzina": 1.856
     }
   },
   "national": {
-    "benzina": 1.872,
-    "gasolio": 2.132
+    "benzina": 1.871,
+    "gasolio": 2.13
   }
 }
