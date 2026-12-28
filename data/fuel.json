@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 15:16 UTC",
-  "dataset_date": "27-12-2026",
+  "updated_at": "2026-12-28 18:56 UTC",
+  "dataset_date": "28-12-2026",
   "source": "Ministero delle Imprese e del Made in Italy (MIMIT)",
   "source_url": "https://www.mimit.gov.it/images/stories/carburanti/MediaRegionaleStradale.csv",
   "license": "IODL 2.0",
@@ -8,15 +8,15 @@
   "regions": {
     "ABRUZZO": {
       "gasolio": 2.131,
-      "benzina": 1.874
+      "benzina": 1.873
     },
     "BASILICATA": {
-      "gasolio": 2.129,
+      "gasolio": 2.128,
       "benzina": 1.891
     },
     "BOLZANO": {
-      "gasolio": 2.141,
-      "benzina": 1.883
+      "gasolio": 2.14,
+      "benzina": 1.882
     },
     "CALABRIA": {
       "gasolio": 2.138,
@@ -24,7 +24,7 @@
     },
     "CAMPANIA": {
       "gasolio": 2.103,
-      "benzina": 1.861
+      "benzina": 1.86
     },
     "EMILIA ROMAGNA": {
       "gasolio": 2.125,
@@ -32,7 +32,7 @@
     },
     "FRIULI VENEZIA GIULIA": {
       "gasolio": 2.132,
-      "benzina": 1.872
+      "benzina": 1.871
     },
     "LAZIO": {
       "gasolio": 2.123,
@@ -59,12 +59,12 @@
       "benzina": 1.858
     },
     "PUGLIA": {
-      "gasolio": 2.117,
+      "gasolio": 2.116,
       "benzina": 1.871
     },
     "SARDEGNA": {
-      "gasolio": 2.135,
-      "benzina": 1.875
+      "gasolio": 2.134,
+      "benzina": 1.874
     },
     "SICILIA": {
       "gasolio": 2.126,
@@ -72,15 +72,15 @@
     },
     "TOSCANA": {
       "gasolio": 2.127,
-      "benzina": 1.87
+      "benzina": 1.871
     },
     "TRENTO": {
       "gasolio": 2.131,
       "benzina": 1.868
     },
     "UMBRIA": {
-      "gasolio": 2.132,
-      "benzina": 1.876
+      "gasolio": 2.131,
+      "benzina": 1.875
     },
     "VALLE D'AOSTA": {
       "gasolio": 2.145,
@@ -93,6 +93,6 @@
   },
   "national": {
     "benzina": 1.87,
-    "gasolio": 2.128
+    "gasolio": 2.127
   }
 }
