@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 16:36 UTC",
-  "dataset_date": "01-01-2027",
+  "updated_at": "2027-01-02 15:16 UTC",
+  "dataset_date": "02-01-2027",
   "source": "Ministero delle Imprese e del Made in Italy (MIMIT)",
   "source_url": "https://www.mimit.gov.it/images/stories/carburanti/MediaRegionaleStradale.csv",
   "license": "IODL 2.0",
@@ -19,7 +19,7 @@
       "benzina": 1.883
     },
     "CALABRIA": {
-      "gasolio": 2.132,
+      "gasolio": 2.131,
       "benzina": 1.875
     },
     "CAMPANIA": {
@@ -52,7 +52,7 @@
     },
     "MOLISE": {
       "gasolio": 2.138,
-      "benzina": 1.885
+      "benzina": 1.886
     },
     "PIEMONTE": {
       "gasolio": 2.116,
@@ -83,12 +83,12 @@
       "benzina": 1.872
     },
     "VALLE D'AOSTA": {
-      "gasolio": 2.139,
-      "benzina": 1.874
+      "gasolio": 2.137,
+      "benzina": 1.87
     },
     "VENETO": {
       "gasolio": 2.109,
-      "benzina": 1.854
+      "benzina": 1.853
     }
   },
   "national": {
